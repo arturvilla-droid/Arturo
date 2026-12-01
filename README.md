@@ -1,4 +1,4 @@
-# 👥 Lista de Alumnos Registrados
+#  Lista de Alumnos Registrados
 
 > [!NOTE]
 > Esta tabla contiene los nombres y números de control de los integrantes del grupo.
